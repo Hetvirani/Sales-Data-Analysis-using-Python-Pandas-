@@ -6,6 +6,8 @@ It generates synthetic sales transaction data programmatically and analyzes it t
 useful business insights such as revenue trends and performance by region and product.
 
 ## Project Structure
+
+```text
 sales-data-analysis/
 ├── data/        # Generated sales dataset (CSV)
 ├── src/         # Python scripts for data generation and analysis
@@ -13,6 +15,7 @@ sales-data-analysis/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
+
 
 ## Tech Stack
 - Python
