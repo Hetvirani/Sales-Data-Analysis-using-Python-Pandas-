@@ -15,7 +15,7 @@ sales-data-analysis/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-
+```
 
 ## Tech Stack
 - Python
